@@ -1,0 +1,204 @@
+{
+  "pets": [
+    {
+      "id": 1,
+      "name": "Buddy",
+      "breed": "Golden Retriever",
+      "age": "2 years",
+      "health": "Vaccinated and dewormed",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1558788353-f76d92427f16",
+      "description": "A playful and friendly dog who loves outdoor activities."
+    },
+    {
+      "id": 2,
+      "name": "Luna",
+      "breed": "Siamese Cat",
+      "age": "1 year",
+      "health": "Spayed, vaccinated",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6",
+      "description": "A calm and affectionate cat who enjoys cuddles."
+    },
+    {
+      "id": 3,
+      "name": "Charlie",
+      "breed": "Beagle",
+      "age": "3 years",
+      "health": "Healthy and energetic",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1601758123927-196d3f3f8d21",
+      "description": "An intelligent and curious beagle, great for families."
+    },
+    {
+      "id": 4,
+      "name": "Milo",
+      "breed": "Tabby Cat",
+      "age": "6 months",
+      "health": "Vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1595433562696-19a519d01617",
+      "description": "Loves playing with toys and climbing furniture."
+    },
+    {
+      "id": 5,
+      "name": "Bella",
+      "breed": "Labrador Retriever",
+      "age": "4 years",
+      "health": "Spayed, vaccinated",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1557976606-d068b971e6e2",
+      "description": "Friendly and loyal companion, great with kids."
+    },
+    {
+      "id": 6,
+      "name": "Rocky",
+      "breed": "German Shepherd",
+      "age": "5 years",
+      "health": "Healthy, dewormed",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1601758064221-0c3b3b1c16f5",
+      "description": "Protective and obedient, ideal for home security."
+    },
+    {
+      "id": 7,
+      "name": "Coco",
+      "breed": "Pomeranian",
+      "age": "2 years",
+      "health": "Vaccinated",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b",
+      "description": "Small, fluffy, and full of energy."
+    },
+    {
+      "id": 8,
+      "name": "Oliver",
+      "breed": "British Shorthair",
+      "age": "3 years",
+      "health": "Healthy",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006",
+      "description": "Calm and easygoing cat who loves lounging."
+    },
+    {
+      "id": 9,
+      "name": "Daisy",
+      "breed": "Cocker Spaniel",
+      "age": "2 years",
+      "health": "Vaccinated and dewormed",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e",
+      "description": "Sweet and playful; loves being around people."
+    },
+    {
+      "id": 10,
+      "name": "Simba",
+      "breed": "Maine Coon",
+      "age": "1.5 years",
+      "health": "Healthy",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1595433707802-5ec0bafc8e94",
+      "description": "Large and fluffy cat with a gentle temperament."
+    },
+    {
+      "id": 11,
+      "name": "Max",
+      "breed": "Bulldog",
+      "age": "4 years",
+      "health": "Vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1583337130417-3346a1ee32d1",
+      "description": "Calm and loyal, loves short walks and naps."
+    },
+    {
+      "id": 12,
+      "name": "Nala",
+      "breed": "Persian Cat",
+      "age": "2 years",
+      "health": "Healthy",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1604537466573-1ec6fdb2449e",
+      "description": "Elegant and soft-spoken, enjoys attention."
+    },
+    {
+      "id": 13,
+      "name": "Rex",
+      "breed": "Rottweiler",
+      "age": "3 years",
+      "health": "Vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+      "description": "Strong and loyal; needs an experienced owner."
+    },
+    {
+      "id": 14,
+      "name": "Misty",
+      "breed": "Scottish Fold",
+      "age": "1 year",
+      "health": "Healthy",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1560114928-40f1f1eb26a0",
+      "description": "Curious and affectionate cat with folded ears."
+    },
+    {
+      "id": 15,
+      "name": "Leo",
+      "breed": "Husky",
+      "age": "2 years",
+      "health": "Vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a",
+      "description": "Energetic and playful; loves cold weather."
+    },
+    {
+      "id": 16,
+      "name": "Ruby",
+      "breed": "Bichon Frise",
+      "age": "3 years",
+      "health": "Spayed, vaccinated",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1557976606-d068b971e6e2",
+      "description": "Cheerful and affectionate; hypoallergenic coat."
+    },
+    {
+      "id": 17,
+      "name": "Oscar",
+      "breed": "Dalmatian",
+      "age": "4 years",
+      "health": "Healthy",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e",
+      "description": "Friendly and active dog with a unique spotted coat."
+    },
+    {
+      "id": 18,
+      "name": "Chloe",
+      "breed": "Ragdoll Cat",
+      "age": "1.5 years",
+      "health": "Healthy",
+      "gender": "Female",
+      "image": "https://images.unsplash.com/photo-1601758123927-196d3f3f8d21",
+      "description": "Gentle and affectionate cat who goes limp when held."
+    },
+    {
+      "id": 19,
+      "name": "Finn",
+      "breed": "Border Collie",
+      "age": "2 years",
+      "health": "Healthy, vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+      "description": "Highly intelligent and energetic; great for training."
+    },
+    {
+      "id": 20,
+      "name": "Toby",
+      "breed": "Shih Tzu",
+      "age": "5 years",
+      "health": "Vaccinated",
+      "gender": "Male",
+      "image": "https://images.unsplash.com/photo-1601758123927-196d3f3f8d21",
+      "description": "Small, loving, and easygoing; great apartment pet."
+    }
+  ]
+}
